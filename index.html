@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harshada Padmar, Python and AI developer</title>
+<meta name="claude:search" content="Portfolio website of Harshada Padmar, an MCA Data Science student. Visitors can tap questions for quick answers and browse projects, skills, experience and education. It has a top menu with separate Home, About, Skills, Projects, Achievements and Contact views, cards and an education timeline in navy and grey.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8fc;--alt:#e9effa;--ink:#14213d;--blue:#1f4e8c;--mark:#ffe27a;--line:#d5deec;--card:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1828;--alt:#132036;--ink:#e8eefa;--blue:#93bbf5;--mark:#6b5a12;--line:#2b3a55;--card:#1a2842;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1828;--alt:#132036;--ink:#e8eefa;--blue:#93bbf5;--mark:#6b5a12;--line:#2b3a55;--card:#1a2842;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(4rem + env(safe-area-inset-top,0px))}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.1rem/1.6 "Source Sans 3",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:1.4rem;overflow-x:auto;padding:.8rem 1.5rem;white-space:nowrap}
+.top a{text-decoration:none}
+.wrap{max-width:62rem;margin:auto;padding:3.5rem 1.5rem}
+.alt{background:var(--alt)}
+h1,h2,h3{font-family:"Source Sans 3",system-ui,sans-serif;line-height:1.15;margin:0 0 .6rem}
+h1{font-size:clamp(3rem,10vw,5.5rem);color:var(--blue)}
+h2{font-size:2.2rem;margin-bottom:1.8rem}h2::after{content:"";display:block;width:3rem;height:.4rem;background:var(--mark);margin-top:.5rem}
+h3{font-size:1.25rem}a{color:var(--blue);font-weight:600}p{margin:.3rem 0}.tech{color:var(--blue)}
+.links{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1rem}
+.ask{margin-top:2rem;background:var(--card);border:2px solid var(--blue);border-radius:14px;padding:1.2rem}
+button{font:inherit;color:var(--ink);background:none;border:1px solid var(--line);border-radius:99px;padding:.35rem .9rem;margin:0 .4rem .5rem 0;cursor:pointer}
+button[aria-pressed="true"]{background:var(--mark);border-color:var(--mark)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}#answer{min-height:5em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.2rem}
+article{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:10px;padding:1.3rem}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0}
+ul li{background:var(--alt);border-radius:6px;padding:.15rem .7rem}
+.time{list-style:none;margin:0;padding:0;border-left:3px solid var(--blue)}
+.time li{position:relative;padding:0 0 1.8rem 1.6rem}
+.time li::before{content:"";position:absolute;left:-10px;top:.2rem;width:17px;height:17px;border-radius:50%;background:var(--mark);border:3px solid var(--blue)}
+.hero{text-align:center;padding-top:5rem}.hero h1{font-size:clamp(2.6rem,8vw,4.5rem)}.hero p{max-width:40rem;margin:.8rem auto}
+.cta{justify-content:center;margin-top:2rem}.cta a{border:2px solid var(--blue);border-radius:99px;padding:.5rem 1.4rem;text-decoration:none}
+.top{justify-content:safe center}.top a[aria-current]{background:var(--mark);color:var(--ink);border-radius:6px;padding:0 .5rem}
+section[hidden]{display:none}
+/* formal theme */
+:root{--bg:#fff;--alt:#f1f3f6;--ink:#1d2533;--blue:#173a66;--mark:#dbe3ee;--line:#dde1e8;--card:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111722;--alt:#1b2433;--ink:#e6eaf2;--blue:#a9c4ea;--mark:#2c3a52;--line:#2c3749;--card:#161e2c}}
+:root[data-theme="dark"]{--bg:#111722;--alt:#1b2433;--ink:#e6eaf2;--blue:#a9c4ea;--mark:#2c3a52;--line:#2c3749;--card:#161e2c}
+h1,h2,h3{font-weight:600}h2{font-size:1.9rem}h2::after{height:2px;background:var(--blue)}
+article{border-top:1px solid var(--line);border-radius:4px}ul li{border-radius:3px}
+.hero h1{font-size:clamp(2.4rem,6vw,3.6rem)}.cta a{border-width:1px;border-radius:4px}.cta a:first-child{background:var(--blue);color:var(--bg)}
+</style>
+</head>
+<body>
+<nav class="top"><a href="#home">Home</a><a href="#about">About me</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact me</a></nav>
+<main>
+<section id="home"><div class="wrap hero"><h1>Harshada Padmar</h1><p class="tech">MCA (Data Science) student and Python developer</p>
+<p>I build Python applications using retrieval-augmented generation, REST APIs and databases. I’m seeking opportunities to apply these skills to data-driven products.</p>
+<div class="links cta"><a href="#projects">See my projects</a><a href="#contact">Contact me</a></div></div></section>
+<section id="about"><div class="wrap"><h2>About me</h2><p>I’m pursuing an MCA in Data Science at R. C. Patel IMRD, Shirpur. I work with Python, Java and SQL, and I’m familiar with machine learning, NLP and large language models.</p>
+
+</div></section>
+<section id="education" data-p="about" class=""><div class="wrap"><h2>Education</h2><ol class="time"><li><h3>MCA (Data Science)</h3><p>R. C. Patel IMRD, Shirpur</p><p class="tech">CGPA 9.54, expected May 2027</p></li><li><h3>B.Sc. Computer Science</h3><p>Dadasaheb Rawal College, Dondaicha</p><p class="tech">CGPA 9.12, June 2025</p></li><li><h3>HSC</h3><p>Nutan Highschool, Dondaicha</p><p class="tech">82%, March 2022</p></li><li><h3>SSC</h3><p>Nutan Highschool, Dondaicha</p><p class="tech">89.80%, March 2020</p></li></ol></div></section>
+<section id="experience" data-p="about" class=""><div class="wrap"><h2>Experience</h2><div class="grid"><article><h3>Python Trainee, iBase Electrosoft LLP, Pune</h3><p>Short-term internship covering Python fundamentals and programming logic, building small programs.</p></article>
+<article><h3>Student Assistant, IMRD Shirpur</h3><p>Earn and Learn Scheme: library operations, data entry, records and office documentation.</p></article></div></div></section>
+<section id="skills" class=""><div class="wrap"><h2>Skills</h2><div class="grid"><article><h3>Languages</h3><ul><li>Python</li><li>Java</li><li>C++</li><li>SQL</li></ul></article><article><h3>Data processing</h3><ul><li>Pandas</li><li>NumPy</li><li>Data cleaning</li><li>Data transformation</li></ul></article><article><h3>Databases</h3><ul><li>MySQL</li><li>SQL Server</li><li>pgAdmin</li></ul></article><article><h3>Tools</h3><ul><li>Jupyter</li><li>Colab</li><li>VS Code</li><li>Excel</li><li>Git</li><li>GitHub</li></ul></article><article><h3>Concepts</h3><ul><li>Object-oriented programming</li><li>DBMS</li></ul></article><article><h3>Strengths</h3><ul><li>Problem solving</li><li>Analytical thinking</li><li>Communication</li><li>Teamwork</li><li>Time management</li></ul></article></div></div></section>
+<section id="projects" class=""><div class="wrap"><h2>Projects</h2><div class="grid"><article><h3>DocuMind: document Q&amp;A</h3>
+<p>Ask questions about a PDF and get context-aware answers. Semantic search finds the relevant passages and Mistral writes the response.</p>
+<p class="tech">Python, FastAPI, React, FAISS, Sentence Transformers, Mistral (Ollama)</p>
+<a href="https://github.com/harshadapadmar113/Documind-RAG-Chatboat" target="_blank" rel="noopener">View DocuMind code</a></article>
+<article><h3>NL2PLC Studio: plain language to control code</h3>
+<p>Research project for the FIRE 2026 AI4 Industrial Automation shared task, generating PLC Structured Text and Rust from instructions. I explored QLoRA model adaptation, Control IR and code validation.</p>
+<p class="tech">Python, FastAPI, Qwen2.5-Coder, QLoRA, Rust, Structured Text, Modbus</p>
+<a href="https://github.com/harshadapadmar113/NL2PLC-studio" target="_blank" rel="noopener">View NL2PLC code</a></article>
+<article><h3>RepoPulse: GitHub project insights</h3>
+<p>A full-stack app that analyses a repository’s activity, contributors and project health.</p>
+<p class="tech">React, FastAPI, Python, MySQL, GitHub REST API</p>
+<a href="https://github.com/harshadapadmar113/RepoPulse" target="_blank" rel="noopener">View RepoPulse code</a></article></div></div></section>
+<section id="achievements" class=""><div class="wrap"><h2>Achievements</h2><div class="grid"><article><h3>Certifications</h3><ul><li>IIT Bombay Python</li><li>IIT Bombay PostgreSQL</li><li>Microsoft Power BI</li><li>Java Programming</li><li>AMCAT Certified (2026)</li></ul></article><article><h3>Research presentation</h3><p>Presented a paper on “AI-driven smart urban waste management” at a National Conference (2026).</p></article></div></div></section>
+<section id="contact" class=""><div class="wrap"><h2>Contact me</h2><p>Have an opportunity or a question? I’d be glad to hear from you.</p><div class="links"><a href="mailto:harshadapadmar@gmail.com">harshadapadmar@gmail.com</a><a href="https://github.com/harshadapadmar113" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/harshada-padmar" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
+</main>
+<script>
+function show(){var ids=['home','about','skills','projects','achievements','contact'];var h=location.hash.slice(1);if(ids.indexOf(h)<0)h='home';
+document.querySelectorAll('main section').forEach(function(x){x.hidden=(x.dataset.p||x.id)!==h});
+document.querySelectorAll('.top a').forEach(function(a){a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
